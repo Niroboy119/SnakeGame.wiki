@@ -5,20 +5,33 @@
 ### 1. No Items to Eat, so the Snake Does Not Grow
 
 In a traditional snake game, the snake starts off as a very small creature 
-and on the screen there are small items present which the snake eats to grow larger.
-Within this code implementation there are no items present which means the 
-snake cannot eat them, which consequently means the snake cannot grow. So the code has to involve the items and there should be a code which 
+and on the screen, there are small items present which the snake eats to grow larger.
+Within this code implementation, there are no items present which means the snake cannot eat them, which consequently means the snake cannot grow. So the code has to involve the items and there should be a code which 
 states what happens after the snake eats the items. 
 
-### 2. Score is Not Visible
+### 2. The score is Not Visible
 
-On the screen the score is not visible and so the score is not shown to the player. There is no way for the player to know how he/she is doing, there is now way for them to see their performance. In the traditional snake game when the snake eats an item
+On the screen, the score is not visible and so the score is not shown to the player. There is no way for the player to know how he/she is doing, there is no way for them to see their performance. In the traditional snake game when the snake eats an item
 the score increases and it is displayed clearly. This part will take some coding to do and it will be linked with the previous part discussed above, so essentially for this part to be completed the previous part has to be completed first.
 
 ### 3. There are No Obstacles
 
-Another thing that needs to be added to the game are the obstacles. As the snake
+Another thing that needs to be added to the game is the obstacles. As the snake
 navigates through the screen, it will have to find items to eat so that it can grow
 but there should be obstacles in between to make it harder on the player to accomplish these tasks (like in the original game).
 So this part will need to be added carefully and diligently. These obstacles can appear randomly and they can appear in random positions.
 They do not have to look the same either, one obstacle can be way bigger than the other or it can be way smaller than the other.
+
+## Functional Issues 
+
+### 1. Snake movement restricted
+
+The snake is not able to go anywhere on the screen. It should be able to traverse the entire area of the game screen. This is a major functionality issue as it restricts the snake’s movement within the game. For example, if the point object that the snake has to eat in order to grow is at the edge of the screen there is no way that the snake can get to it, therefore making the player unable to progress further in the game.
+
+### 2. Snake movement speed is not constant
+
+The snake’s movement speed is not consistent. At a point when the up or down arrow keys are pressed, the movement speed of the snake changes (it accelerates drastically). This should not happen as the movement of the snake is supposed to be uniform for all the arrow keys.
+
+### 3. Color Inconsistency
+
+The game doesn’t follow a set color palette. Random and unmatching are displayed each time an arrow key is pressed. This can greatly hinder player experience playing the game as sometimes the color might make them lose the point object or crash into an obstacle.
