@@ -1,6 +1,6 @@
 # Snake Game
 
-![Snake game capture](![snake_game_img](https://user-images.githubusercontent.com/55313654/94769117-d9b66180-03e3-11eb-9b90-9893d5b6142c.png))
+![snake_game_img](https://user-images.githubusercontent.com/55313654/94769275-3fa2e900-03e4-11eb-9c8b-b613f59c58bd.png)
 
 ## Introduction
 
