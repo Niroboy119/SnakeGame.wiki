@@ -1,5 +1,7 @@
 # Snake Game
 
+![Snake game capture](![snake_game_img](https://user-images.githubusercontent.com/55313654/94769117-d9b66180-03e3-11eb-9b90-9893d5b6142c.png))
+
 ## Introduction
 
 This is a very traditional snake game. One of the most famous games of all time, that is still going strong and is beloved by everyone. In this game there are several parts present that can interacted with
